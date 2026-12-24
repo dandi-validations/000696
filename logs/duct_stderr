@@ -1,0 +1,26 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-24 14:21:24,637 [    INFO] Validating 7 files
+2026-12-24 14:21:35,544 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:21:35,687 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:21:35,795 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:21:35,799 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:21:35,835 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:21:35,969 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:21:36,070 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-24 14:24:09,580 [    INFO] [1/7] sub-TR14-512ch/sub-TR14-512ch_ecephys.nwb: failed
+2026-12-24 14:24:09,580 [    INFO] [2/7] sub-TR8/sub-TR8_ecephys.nwb: failed
+2026-12-24 14:24:09,580 [    INFO] [3/7] sub-TR12-512ch/sub-TR12-512ch_ecephys.nwb: failed
+2026-12-24 14:24:09,580 [    INFO] [4/7] sub-TR15-512ch/sub-TR15-512ch_ecephys.nwb: failed
+2026-12-24 14:24:09,580 [    INFO] [5/7] sub-TR13/sub-TR13_ecephys.nwb: failed
+2026-12-24 14:24:09,580 [    INFO] [6/7] sub-TR17/sub-TR17_ecephys.nwb: failed
+2026-12-24 14:24:09,580 [    INFO] [7/7] sub-TR11/sub-TR11_ecephys.nwb: failed
+2026-12-24 14:24:09,734 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.24-14.21.22Z-3796.log
+Error: A process in the process pool was terminated abruptly while the future was running or pending.
+dandi validate did not complete; no results are recorded.
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
